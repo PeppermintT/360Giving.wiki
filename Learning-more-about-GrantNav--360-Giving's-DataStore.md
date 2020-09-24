@@ -27,7 +27,7 @@ There is an open contracts standard https://standard.open-contracting.org/latest
 
 ##Proportion of funders who share their data?
  - short answer - dunno
- - they reckon they have 75% of the bif funders
- - 
+ - they reckon they have 75% of the big funders
+ - but don't have LAs - lots of money is missed that is distributed via them.
  - they have around 153 publishers
 - this has really gone up as a result of covid and the covid tracker
